@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+.env
+data/
+load_text_and_pdf.ipynb
+.DS_Store
+
+
